@@ -1,4 +1,4 @@
-[Adblock Plus]
+[My filter list]
 ||xvideos.com^
 ||noodlemagazine.com^
 ||redtube.com^
