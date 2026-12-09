@@ -1,0 +1,13 @@
+[Adblock Plus]
+||xvideos.com^
+||noodlemagazine.com^
+||redtube.com^
+||redtube.com.br^
+||pornhub.com^
+||rule34.xxx^
+||rule34.paheal.net^
+||danbooru.donmai.us^
+||gelbooru.com^
+||rule34.us^
+||pixiv.net^
+||fanbox.cc^
